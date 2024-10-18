@@ -1,2 +1,9 @@
+#Description📃
+Night Dungeon est un jeu d'aventure dont le but sera de trouver un objet mystique qui nous permettra de sortir du donjon. <br>
+Cependant, ce ne sera pas si simple : des pièges, des monstres et des boss vous attendent pour vous empêcher de sortir du donjon.
 
-[Home.md](https://github.com/user-attachments/files/17439306/Home.md)
+
+# Authors✍️
+
+- [@mrtnGLSR](https://github.com/mrtnGLSR)
+- [@Thibault343](https://github.com/Thibault343)
