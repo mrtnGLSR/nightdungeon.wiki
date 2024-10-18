@@ -1,0 +1,1 @@
+La jeu se termine lorsque le joueur est mort ou que il a trouver l'objet mystique. 
