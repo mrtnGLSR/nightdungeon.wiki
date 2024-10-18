@@ -1,7 +1,7 @@
 
 Les mobs sont des entités qui viennent à la rencontre du joueur pour luis infligé des dégâts.
 Les mobs apparaissent aléatoirement dans le donjon.
-### Mobs
+## Mobs
 ### Black Knight🏇
 Les Black Knight est un mob qui apparait aléatoirement dans le donjon et qui inflige des dégâts de **[type 1](#type-1)** à l'aide de son épée.
 Il se combat au corps-à-corps.
